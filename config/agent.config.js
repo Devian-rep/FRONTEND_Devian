@@ -1,7 +1,7 @@
 const AGENT_CONFIG = {
   name: "Devian AI",
   tokenEndpoint:
-    "https://25e4c76efadfef53b71bde88c82ad9.e2.environment.api.powerplatform.com/copilotstudio/agenticruntime/3p/dataverse-backed/authenticated/bots/cr278_assistentedecdigosafra_MH05LN/conversations?api-version=2022-03-01-preview",
+    "https://default25e4c76efadfef53b71bde88c82ad9.e2.environment.api.powerplatform.com/powervirtualagents/botsbyschema/cr278_assistentedecdigosafra_MH05LN/directline/token?api-version=2022-03-01-preview",
     
   quickPrompts: [
     {

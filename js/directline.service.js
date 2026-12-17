@@ -6,24 +6,13 @@ class DirectLineService {
   }
 
   async connect(onMessageCallback) {
-    // Tenta primeiro GET (Token Endpoint clássico); se retornar 404/405, usa POST (nova Cadeia de Conexão)
-    let res = await fetch(this.endpoint);
-    if (res.status === 404 || res.status === 405) {
-      res = await fetch(this.endpoint, { method: "POST" });
-    }
+    const res = await fetch(this.endpoint);
     if (!res.ok) throw new Error(`HTTP ${res.status} ao obter token`);
-    const data = await res.json();
-
-    this.client = new DirectLine.DirectLine({
-      token: data.token,
-      conversationId: data.conversationId
-    });
-
+    const { token } = await res.json();
+    this.client = new DirectLine.DirectLine({ token });
     this.client.activity$
       .filter(a => a.type === "message" && a.from.id !== this.userId)
-      .subscribe(activity => {
-        if (activity.text) onMessageCallback(activity.text);
-      });
+      .subscribe(a => { if (a.text) onMessageCallback(a.text); });
   }
 
   sendMessage(text) {
