@@ -76,3 +76,6 @@
 
 .typing-indicator { padding: 0 28px 10px; font-size: 0.82rem; color: var(--accent-gold); }
 .hidden { display: none; }
+.typing-indicator img {
+  width: 12px; height: 12px; border-radius: 10px;
+}
