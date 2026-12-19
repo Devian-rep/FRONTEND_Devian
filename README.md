@@ -37,7 +37,7 @@ O frontend comunica-se diretamente com o Copilot Studio via **Direct Line API**,
 ## 📃 Roteiro da demonstração
 O portal está publicado no **GitHub Pages** e já conectado diretamente ao ambiente do **Devian AI** no Microsoft Copilot Studio. Não é necessário instalar nada ou fazer login para testar.
 
-* **Acesse a demonstração aqui:** `https://SEU_USUARIO.github.io/devian-portal-demoday/`
+* **Acesse a demonstração aqui:** `https://devian-rep.github.io/FRONTEND_Devian/`
 
 ### 🤖 Como experimentar o agente na prática
 
